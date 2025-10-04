@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import forestImg from "../phaser/assets/forest.png";
+
 // Placeholder mascot image (replace with actual avatar later)
 // Mascot removed as requested
 
